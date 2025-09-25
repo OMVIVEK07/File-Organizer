@@ -1,4 +1,4 @@
-# CodeAlpha Task Automation Tool
+
 
 A Python automation tool for common file and web tasks, built for the CodeAlpha internship program.
 
