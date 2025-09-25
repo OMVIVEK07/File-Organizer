@@ -1,0 +1,3 @@
+- [x] Add validation in organize_files_by_type to check if source_folder is a directory
+- [x] Add validation in extract_emails_from_file for input_file being a file and adjust output_file if directory
+- [x] Add validation in scrape_webpage_title to adjust output_file if directory
